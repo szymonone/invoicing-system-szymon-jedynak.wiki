@@ -1,4 +1,4 @@
-When you see Expected line ending for file is LF(\n), but CRLF(\r\n) is detected, You need use in your terminal: 
+When you see Expected line ending for file is LF(\n), but CRLF(\r\n) is detected, You use this in your terminal: 
 
 git config core.autocrlf false
 
