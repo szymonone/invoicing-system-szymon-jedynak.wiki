@@ -1,1 +1,1 @@
-Konfiguracja
+[Konfiguracja](https://github.com/szymonone/invoicing-system-szymon-jedynak/wiki/End-of-Line-%E2%80%90-Expected-line-ending-for-file-is-LF(%5Cn),-but-CRLF(%5Cr%5Cn)-is-detected.)
